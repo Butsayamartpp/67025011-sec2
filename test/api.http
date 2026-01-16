@@ -1,0 +1,58 @@
+###
+GET http://localhost:3000/api/users
+
+###
+GET http://localhost:3000/api/roles
+
+###
+POST http://localhost:3000/api/roles
+Content-Type: application/json
+
+###
+GET http://localhost:3000/api/users/10
+
+###
+POST http://localhost:3000/api/users
+Content-Type: application/json
+
+
+{
+    "name": "John Doe",
+    "email": "John@doe.com",
+    "phone": "0950572463"
+}
+
+
+###
+POST http://localhost:3000/api/products
+Content-Type: application/json
+
+{
+    "ProductID":  12345,
+    "ProductName": "phone",
+    "price": 12.00,
+    "Cost": 9.50,
+    "note": "-"
+}
+###
+POST http://localhost:3000/api/products
+Content-Type: application/json
+
+{
+    "ProductID":  1234,
+    "ProductName": "pp",
+    "price": 12.00,
+    "Cost": 9.50,
+    "note": "-"
+}
+###
+POST http://localhost:3000/api/products
+Content-Type: application/json
+
+{
+    "ProductID":  12,
+    "ProductName": "hahhh",
+    "price": 12.00,
+    "Cost": 9.50,
+    "note": "-"
+}
